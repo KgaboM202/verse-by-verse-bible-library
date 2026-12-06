@@ -1,0 +1,16 @@
+{
+  "bsb.json": {
+    "bytes": 4101822,
+    "sha256": "1638590a88db5c7e841e7824c20621b84f82cfd528b1017106d45ceedf2c78e2",
+    "books": 66,
+    "chapters": 1189,
+    "verse_records": 31086
+  },
+  "web.json": {
+    "bytes": 4247599,
+    "sha256": "c077a336dfac9db4ee2be4f281189fcb5cd2b2d0963d52b0fd0da212107b62f9",
+    "books": 66,
+    "chapters": 1189,
+    "verse_records": 31103
+  }
+}
